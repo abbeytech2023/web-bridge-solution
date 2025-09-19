@@ -37,7 +37,7 @@ function Header() {
           </a>
           <a
             href="#contact"
-            className="px-4 py-2 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-full hover:opacity-90 transition"
+            className="px-4 py-2 bg-gradient-to-r from-orange-600 to-red-600 text-white rounded-full hover:opacity-90 transition"
           >
             Contact
           </a>
